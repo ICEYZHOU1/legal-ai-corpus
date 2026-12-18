@@ -1,0 +1,103 @@
+[
+  {
+    "file": "2024-法释〔2024〕1号-423442.md",
+    "source_url": "https://www.court.gov.cn/fabu/xiangqing/423442.html",
+    "status": "existing"
+  },
+  {
+    "file": "2025-法释〔2025〕8号-465541.md",
+    "source_url": "https://www.court.gov.cn/fabu/xiangqing/465541.html",
+    "status": "new",
+    "meta": {
+      "subject": "最高人民法院",
+      "document_type": "司法解释",
+      "title": "最高法发布《最高人民法院关于审理政府信息公开行政案件适用法律若干问题的解释》",
+      "doc_no": "法释〔2025〕8号",
+      "authority_level": "司法解释",
+      "adopted_date": "2024年12月24日",
+      "effective_date": "2025年6月1日",
+      "publish_date": "2025-05-20",
+      "source": "最高人民法院新闻局",
+      "source_url": "https://www.court.gov.cn/fabu/xiangqing/465541.html",
+      "collected_at": "2026-12-18",
+      "tags": [
+        "行政"
+      ],
+      "year": "2025"
+    }
+  },
+  {
+    "file": "2025-法释〔2025〕10号-471731.md",
+    "source_url": "https://www.court.gov.cn/fabu/xiangqing/471731.html",
+    "status": "new",
+    "meta": {
+      "subject": "最高人民法院",
+      "document_type": "司法解释",
+      "title": "最高人民法院发布《关于审理执行异议之诉案件适用法律问题的解释》",
+      "doc_no": "法释〔2025〕10号",
+      "authority_level": "司法解释",
+      "adopted_date": "2024年12月14日",
+      "effective_date": "2025年7月24日",
+      "publish_date": "2025-07-23",
+      "source": "最高人民法院新闻局",
+      "source_url": "https://www.court.gov.cn/fabu/xiangqing/471731.html",
+      "collected_at": "2026-12-18",
+      "tags": [
+        "执行"
+      ],
+      "year": "2025"
+    }
+  },
+  {
+    "file": "2025-法释〔2025〕2号-454651.md",
+    "source_url": "https://www.court.gov.cn/fabu/xiangqing/454651.html",
+    "status": "existing"
+  },
+  {
+    "file": "2023-法释〔2023〕11号-417752.md",
+    "source_url": "https://www.court.gov.cn/fabu/xiangqing/417752.html",
+    "status": "existing"
+  },
+  {
+    "file": "2023-法释〔2023〕5号-408932.md",
+    "source_url": "https://www.court.gov.cn/fabu/xiangqing/408932.html",
+    "status": "existing"
+  },
+  {
+    "file": "2023-法释〔2023〕8号-408822.md",
+    "source_url": "https://www.court.gov.cn/fabu/xiangqing/408822.html",
+    "status": "existing"
+  },
+  {
+    "file": "2023-法释〔2023〕13号-419382.md",
+    "source_url": "https://www.court.gov.cn/fabu/xiangqing/419382.html",
+    "status": "existing"
+  },
+  {
+    "file": "2023-法释〔2023〕12号-419042.md",
+    "source_url": "https://www.court.gov.cn/fabu/xiangqing/419042.html",
+    "status": "new",
+    "meta": {
+      "subject": "最高人民法院",
+      "document_type": "司法解释",
+      "title": "最高人民法院发布涉外民事关系法律适用法司法解释（二）",
+      "doc_no": "法释〔2023〕12号",
+      "authority_level": "司法解释",
+      "adopted_date": "2023年8月30日",
+      "effective_date": "2024年1月1日",
+      "publish_date": "2023-12-01",
+      "source": "最高人民法院新闻局",
+      "source_url": "https://www.court.gov.cn/fabu/xiangqing/419042.html",
+      "collected_at": "2026-12-18",
+      "tags": [
+        "涉外"
+      ],
+      "year": "2023"
+    }
+  },
+  {
+    "file": "2026-法释〔2026〕16号-508041.md",
+    "source_url": "https://www.court.gov.cn/fabu/xiangqing/508041.html",
+    "status": "existing"
+  }
+]
